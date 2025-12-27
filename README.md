@@ -4,7 +4,7 @@ Learning Python for neuroscience and biological signal analysis.
 
 ## Contents
 - Basic time-series handling
-😉 - Simple visualizations
+- Simple visualizations
 - Exploratory analysis
 
 ## Status
